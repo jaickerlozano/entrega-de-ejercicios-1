@@ -1,0 +1,71 @@
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>Tarea Entregable 1</title>
+  <meta name="description" content="Descubre y aprende todo lo relacionado con el Desarrollo FullStack">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    #container-input {
+      display: flex;
+      flex-direction: column;
+    }
+
+    #input {
+      width: 500px;
+      max-width: 1000px;
+      margin-bottom: 10px;
+    }
+
+    button {
+      max-width: 100px;
+      padding: 7px 5px;
+      border-radius: 5px;
+      color: bisque;
+      background-color: rgb(58, 58, 137);
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div>
+    <h1>Ejercicio 9</h1>
+    <p><a href="index.html">Volver al índice</a></p>
+  </div>
+
+  <div>
+    <h2>9. Lista de Tareas con LocalStorage</h2>
+    <p><strong>Objetivo del ejercicio:</strong>Practicar persistencia de datos con localStorage.</p>
+    <p>Crea una aplicación de lista de tareas.</p>
+    <ul>
+      <li> Cada tarea debe incluir un texto y un checkbox para marcarla como completada.</li>
+      <li> Las tareas se deben guardar en localStorage para que persistan incluso si la página se recarga.</li>
+      <li> Debe incluir un botón para limpiar todas las tareas completadas y actualizar el localStorage.</li>
+    </ul>
+  </div>
+
+  <div id="container">
+    <div id="container-input">
+      <textarea name="name" id="input" placeholder="Ingresa una tarea aquí..."></textarea>
+      <div>
+        <button type="button" id="btnAgregarTarea">Agregar tarea</button>
+        <button type="button" id="btnLimpiarTareas">Limpiar</button>
+      </div>
+    </div>
+    <h3>Lista</h3>
+    <ul id="lista"></ul>
+  </div>
+
+  <footer>
+    <p>© Conquer Crypto 2023 - <a href="aviso-legal.html">Aviso Legal</a></p>
+  </footer>
+
+  <script type="module" src="js_ejercicio9.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>Tarea Entregable 1</title>
+  <meta name="description" content="Descubre y aprende todo lo relacionado con el Desarrollo FullStack">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    #texto {
+      width: 500px;
+      max-width: 500px; /* sigue limitando el máximo */
+    }
+
+    #contenedorCantidades {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    span {
+      font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-weight: 400;
+      text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 20px #00f, 0 0 30px #00f, 0 0 40px #00f;
+      color: #fff;
+    }
+
+    .span1 {
+      color: rgb(122, 39, 200);
+    }
+
+    .span2 {
+      color: rgb(34, 36, 123);
+    }
+
+  </style>
+</head>
+
+<body>
+  <div>
+    <h1>Ejercicio 8</h1>
+    <p><a href="index.html">Volver al índice</a></p>
+  </div>
+
+  <div>
+    <h2>8. Contador de Palabras y Caracteres</h2>
+    <p><strong>Objetivo del ejercicio:</strong> Practicar eventos en tiempo real y manipulación avanzada del DOM.</p>
+    <p>Crea una página con un campo de texto donde el usuario pueda escribir un párrafo.</p>
+    <ul>
+      <li> Muestra en tiempo real el número de caracteres y palabras ingresados debajo del campo.</li>
+      <li> Palabras deben ser separadas por espacios, y los caracteres no deben incluir espacios ni saltos de línea.</li>
+    </ul>
+  </div>
+
+  <div id="container">
+    <h3>Cuenta palabras y caracteres</h3>
+    <textarea name="texto" id="texto" placeholder="Ingrese un párrafo" required></textarea>
+    <p id="contenedorCantidades"></p>
+  </div>
+
+  <footer>
+    <p>© Conquer Crypto 2023 - <a href="aviso-legal.html">Aviso Legal</a></p>
+  </footer>
+
+  <script type="module" src="js_ejercicio8.js"></script>
+</body>
+
+</html>

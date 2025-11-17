@@ -1,0 +1,72 @@
+<!doctype html>
+<html class="no-js" lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <title>Tarea Entregable 1</title>
+  <meta name="description" content="Descubre y aprende todo lo relacionado con el Desarrollo FullStack">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    .container {
+      padding: 5px 10px;
+    }
+
+    .container__buttons {
+      display: flex;
+      gap: 5px;
+    }
+
+    .button {
+      padding: 5px 10px;
+      border-radius: 5px;
+      color: rgb(222, 222, 222);
+      background-color: rgb(45, 44, 44);
+      border: none;
+      cursor: pointer;
+    }
+
+    .button:hover {
+      background-color: rgb(70, 70, 70);
+    }
+  </style>
+</head>
+
+<body>
+  <div>
+    <h1>Ejercicio 6</h1>
+    <p><a href="index.html">Volver al índice</a></p>
+  </div>
+
+  <div>
+    <h2>6. Temporizador con Inicio, Pausa y Reinicio</h2>
+    <p><strong>Objetivo del ejercicio:</strong> Practicar manejo de eventos, funciones de temporización y manipulación del DOM.</p>
+    <p>Crea una página con un temporizador que comience en 00:00:00. Incluye tres botones: “Iniciar”, “Pausar” y “Reiniciar”.</p>
+    <ul>
+      <li>Al hacer clic en “Iniciar”, el temporizador debe comenzar a contar los segundos, minutos y horas.</li>
+      <li>“Pausar” detiene el conteo pero mantiene el tiempo actual.</li>
+      <li>“Reiniciar” pone el temporizador en 00:00:00.</li>
+    </ul>
+  </div>
+
+  <div>
+    <h3>Temporizador</h3>
+
+    <div class="container">
+      <div class="container__buttons">
+        <button class="button button--iniciar" id="iniciar">Iniciar</button>
+        <button class="button button--pausar" id="pausar">Pausar</button>
+        <button class="button button--reiniciar" id="reiniciar">Reiniciar</button>
+      </div>
+      <p id="timmer">00:00:00</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© Conquer Crypto 2023 - <a href="aviso-legal.html">Aviso Legal</a></p>
+  </footer>
+
+  <script type="module" src="js_ejercicio6.js"></script>
+</body>
+
+</html>

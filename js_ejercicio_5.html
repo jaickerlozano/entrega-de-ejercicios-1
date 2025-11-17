@@ -1,0 +1,87 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <title>Tarea Entregable 1</title>
+  <meta name="description" content="Descubre y aprende todo lo relacionado con el Desarrollo FullStack">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    .calculadora {
+      max-width: 550px;
+      padding: 10px;
+      border: 1px solid black;
+      border-radius: 5px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      background-color: rgb(70, 70, 70);
+    }
+
+    .button {
+      height: 50%;
+      border-radius: 5px;
+      padding: 5px 10px;
+      background-color: rgb(76, 245, 188);
+    }
+
+    .input {
+      background-color: rgb(114, 255, 208);
+      border-radius: 5px;
+    }
+
+    #resultado.error {
+      color: #ff5252;
+      font-weight: bold;
+    }
+    #resultado.success {
+      color: #76ff03;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div>
+    <h1>Ejercicio 5</h1>
+    <p><a href="index.html">Volver al índice</a></p>    
+  </div>
+
+  <div>
+    <h2>5. Calculadora Sencilla</h2>
+    <p><strong>Objetivo del ejercicio:</strong>Practicar la manipulación de formularios, eventos, y lógica básica de JavaScript.</p>
+    <p>Crea una página con dos campos de entrada de números y cuatro botones: "Sumar", "Restar", "Multiplicar", y "Dividir".</p>
+    <ul>
+      <li>Al hacer clic en cualquiera de los botones, debe mostrarse el resultado de la operación en un área de texto o debajo de los botones.</li>
+      <li>Asegúrate de validar los datos para evitar errores (como división por cero o entradas vacías).</li>
+  </div>
+
+  <div>
+    <h3>Calculadora</h3>
+    <div class="calculadora">
+      <div class="container-inputs">
+        <label for="numero1">Primer dígito</label>
+        <input class="input" type="number" name="numero1" id="numero1" placeholder="Ingrese un número">
+        <label for="numero2">Segundo dígito</label>
+        <input class="input" type="number" name="numero2" id="numero2" placeholder="Ingrese un número">        
+      </div>
+      <button data-button="sumar" type="button" id="suma">Sumar</button>
+      <button data-button="restar" type="button" id="resta">Restar</button>
+      <button data-button="multiplicar" type="button" id="multiplicacion">Multiplicar</button>
+      <button data-button="dividir" type="button" id="division">Dividir</button>      
+      <p id="resultado">Resultado = 0</p>
+    </div>
+  </div>
+  <footer>
+    <p>© Conquer Crypto 2023 - <a href="aviso-legal.html">Aviso Legal</a></p>
+  </footer>
+
+  <script type="module" src="js_ejercicio5.js"></script>
+</body>
+
+</html>
